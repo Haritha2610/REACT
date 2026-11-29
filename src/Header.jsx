@@ -7,6 +7,8 @@ function Header() {
         🛍️ MyShop
       </div>
       <nav>
+
+        
         <a href="#home" className="active">Home</a>
         <a href="#shop">Shop</a>
       </nav>
